@@ -1,0 +1,43 @@
+
+body{
+    background-image: url(../_imagens/Blory.webp);
+    background-repeat:no-repeat;
+    background-position: right;
+    background-size:  300px;
+    background-color: blue;
+    color: aquamarine;
+}
+.La{
+    background-color: blueviolet;
+    border-color: orange;
+    border-radius: 10px;
+    border-style: dashed;
+}
+h1{
+    text-align: center;
+    color: orange;
+}
+input{
+    text-align: left;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+}
+select{
+    background-color: white;
+    color: black;
+    
+}
+fieldset{
+    border:solid yellow 4px;
+    border-radius: 10px;
+   
+}
+textarea{
+    background-color: white;
+    color: black;
+}
+.M{
+    width: 800px;
+    height: 25px;
+}
